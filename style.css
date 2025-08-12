@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Comic Sans MS', cursive;
+  text-align: center;
+  background: url('images/background.png') no-repeat center center/cover;
+  cursor: url('images/hammer.png'), auto;
+  color: #ff69b4;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-top: 10px;
+}
+
+#score {
+  font-size: 1.5rem;
+  margin: 10px 0 20px;
+  color: #ffb347;
+}
+
+#startBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+#startBtn img {
+  width: 150px;
+  transition: transform 0.2s;
+}
+
+#startBtn img:hover {
+  transform: scale(1.1);
+}
+
+#game {
+  display: grid;
+  grid-template-columns: repeat(3, 150px);
+  grid-gap: 20px;
+  justify-content: center;
+}
+
+.hole {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: url('images/hole.png') no-repeat center/contain;
+  overflow: hidden;
+}
+
+.mole {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 110px;
+  pointer-events: auto;
+  cursor: pointer;
+  z-index: 2; 
+  user-select: none;
+}
